@@ -10,4 +10,4 @@ Build an interactive Power BI dashboard with:
 KPI cards
 Multiple charts (Bar, Column, Donut, Scatter, Funnel, Treemap, Map)
 Slicers, drill-down, bookmarks, and navigation buttons
-Derive actionable business insights and recommendations
+Derive actionable business insights and recommendations.
